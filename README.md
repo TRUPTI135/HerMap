@@ -31,14 +31,13 @@ Alerts: Firebase Cloud Messaging (FCM), SMS (Twilio)
 Hosting: Vercel / Netlify (Frontend), Railway / Render (Backend)
 
 📁 Folder Structure
-bash
-Copy code
 hermap/
 ├── client/        # React frontend
 ├── server/        # Backend (Node/Django)
 ├── data/          # Sample incident datasets
 ├── docs/          # Reports, architecture diagrams
 └── README.md
+
 🚀 Getting Started
 Clone the repo:
 
